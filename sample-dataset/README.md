@@ -41,8 +41,8 @@ Hyperliquid's public API serves only the most recent 5000 candles per interval
 (about 3.5 days of 1m bars). TikTape keeps the full archive from 1m upward, for
 every Hyperliquid perp, spot and HIP-3 market.
 
-**Need more pairs, 1m bars or a longer range? Get a free API key (30 days of
-history, no card) at
+**Need more pairs, 1m bars or a longer range? Get a free API key (last 30 days
+of history, valid 7 days, no card) at
 [tiktape.xyz](https://tiktape.xyz/?utm_source=github&utm_medium=repo&utm_campaign=btc-eth-sample-2026-11#freeKeyCard).**
 
 ## Files

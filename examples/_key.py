@@ -9,5 +9,5 @@ GET_KEY_URL = "https://tiktape.xyz/?utm_source=github&utm_medium=example&utm_cam
 def api_key() -> str:
     key = os.environ.get("TIKTAPE_API_KEY", "").strip()
     if not key:
-        sys.exit(f"Set TIKTAPE_API_KEY first. Free key (last 30 days, no card): {GET_KEY_URL}")
+        sys.exit(f"Set TIKTAPE_API_KEY first. Free key (last 30 days, valid 7 days, no card): {GET_KEY_URL}")
     return key
