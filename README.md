@@ -11,7 +11,7 @@ archive instead, with the same symbols, timeframes and return format. Everything
 else (markets, tickers, funding rate history, order books) still comes from
 Hyperliquid's public API through CCXT.
 
-**Get a free API key (30 days of history, no card):
+**Get a free API key (last 30 days of history, valid 7 days, no card):
 [tiktape.xyz](https://tiktape.xyz/?utm_source=pypi&utm_medium=readme&utm_campaign=ccxt-tiktape#freeKeyCard).**
 Paid keys unlock the full archive.
 
