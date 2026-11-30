@@ -4,7 +4,7 @@
     TIKTAPE_API_KEY=tt_... python examples/download_csv.py ETH/USDC:USDC 5m 14
 
 Arguments: symbol (default BTC/USDC:USDC), timeframe (default 1m), days back
-(default 7). A free key reads the most recent 30 days; paid keys the full archive.
+(default 7). A TikTape key reads the full archive.
 """
 
 import csv

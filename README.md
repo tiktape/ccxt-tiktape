@@ -11,9 +11,9 @@ archive instead, with the same symbols, timeframes and return format. Everything
 else (markets, tickers, funding rate history, order books) still comes from
 Hyperliquid's public API through CCXT.
 
-**Get a free API key (last 30 days of history, valid 7 days, no card):
-[tiktape.xyz](https://tiktape.xyz/?utm_source=pypi&utm_medium=readme&utm_campaign=ccxt-tiktape#freeKeyCard).**
-Paid keys unlock the full archive.
+**Get an API key with full history, 1 month free (then USD 19/month, cancel anytime):
+[tiktape.xyz/start](https://tiktape.xyz/start?plan=monthly&utm_source=pypi&utm_medium=readme&utm_campaign=ccxt-tiktape).**
+To look at the data first, see the [free sample dataset](#free-sample-dataset).
 
 ## Install
 
@@ -44,7 +44,7 @@ ascending, floats.
 
 ### Runnable examples
 
-Each script runs as is with `TIKTAPE_API_KEY` set ([free key](https://tiktape.xyz/?utm_source=github&utm_medium=readme&utm_campaign=ccxt-tiktape-examples#freeKeyCard), last 30 days):
+Each script runs as is with `TIKTAPE_API_KEY` set ([get a key](https://tiktape.xyz/start?plan=monthly&utm_source=github&utm_medium=readme&utm_campaign=ccxt-tiktape-examples), 1 month free):
 
 | Script | What it shows |
 |---|---|
@@ -83,8 +83,8 @@ exchange.fetch_funding_rate_history("ETH/USDC:USDC", since=...)  # Hyperliquid A
 | `params["until"]` | Latest candle open time, exclusive, ms |
 | `params["paginate"]` | `True` to follow pages from `since` until `until`/now or `limit` |
 
-Requests are spaced 1 s apart by default (free tier: 60 requests per minute, 10000
-per month). On a paid key, lower it with
+Requests are spaced 1 s apart by default (TikTape allows 60 requests per minute per key).
+To go faster, lower it with
 `ccxt_tiktape.tiktape({"apiKey": ..., "options": {"tiktapeRateLimit": 250}})`.
 
 ### Errors

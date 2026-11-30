@@ -144,9 +144,9 @@ def test_paginate_requires_since():
         FakeTikTape().fetch_ohlcv("BTC/USDC:USDC", "1h", params={"paginate": True})
 
 
-def test_missing_api_key_points_to_free_key():
+def test_missing_api_key_points_to_trial():
     ex = FakeTikTape(apiKey="")
-    with pytest.raises(AuthenticationError, match="free key \\(works 7 days"):
+    with pytest.raises(AuthenticationError, match="start\\?plan=monthly.*1 month free"):
         ex.fetch_ohlcv("BTC/USDC:USDC", "1h")
 
 
