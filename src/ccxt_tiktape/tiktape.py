@@ -27,7 +27,9 @@ from ccxt.base.errors import (
 from . import __version__
 
 TIKTAPE_BASE_URL = "https://tiktape.xyz"
-FREE_KEY_URL = "https://tiktape.xyz/?utm_source=pypi&utm_medium=package&utm_campaign=ccxt-tiktape#freeKeyCard"
+GET_KEY_URL = "https://tiktape.xyz/start?plan=monthly&utm_source=pypi&utm_medium=package&utm_campaign=ccxt-tiktape"
+# Deprecated alias: free keys are no longer issued; this now points at GET_KEY_URL.
+FREE_KEY_URL = GET_KEY_URL
 
 # Server-side maximum for one /api/v1/ohlcv request.
 MAX_LIMIT = 10000
@@ -77,8 +79,8 @@ class tiktape(ccxt.hyperliquid):  # noqa: N801 - CCXT exchange classes are lower
                     ],
                 },
                 "options": {
-                    # Minimum milliseconds between TikTape requests. The free tier
-                    # allows 60 requests per minute; lower this on a paid key.
+                    # Minimum milliseconds between TikTape requests. TikTape allows
+                    # 60 requests per minute per key.
                     "tiktapeRateLimit": 1000,
                 },
             },
@@ -113,7 +115,7 @@ class tiktape(ccxt.hyperliquid):  # noqa: N801 - CCXT exchange classes are lower
         """
         if not self.apiKey:
             raise AuthenticationError(
-                self.id + " fetch_ohlcv() requires an apiKey. Get a free key (works 7 days, reads the last 30 days) at " + FREE_KEY_URL
+                self.id + " fetch_ohlcv() requires an apiKey. Get one at " + GET_KEY_URL + " (1 month free, then USD 19/month)"
             )
         if timeframe not in TIMEFRAMES:
             raise BadRequest(self.id + " fetch_ohlcv() does not support timeframe " + str(timeframe))
@@ -231,7 +233,7 @@ class tiktape(ccxt.hyperliquid):  # noqa: N801 - CCXT exchange classes are lower
                 message = body.strip()
         detail = self.id + " " + str(message or reason)
         if code == 401:
-            raise AuthenticationError(detail + ". Get a free key (works 7 days, reads the last 30 days) at " + FREE_KEY_URL)
+            raise AuthenticationError(detail + ". Get a key at " + GET_KEY_URL + " (1 month free, then USD 19/month)")
         if code == 403:
             raise PermissionDenied(detail)
         if code == 429:
@@ -253,4 +255,4 @@ def _register() -> None:
 
 _register()
 
-__all__: list[Any] = ["tiktape", "TIKTAPE_BASE_URL", "FREE_KEY_URL"]
+__all__: list[Any] = ["tiktape", "TIKTAPE_BASE_URL", "GET_KEY_URL", "FREE_KEY_URL"]
