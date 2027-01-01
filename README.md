@@ -11,7 +11,7 @@ archive instead, with the same symbols, timeframes and return format. Everything
 else (markets, tickers, funding rate history, order books) still comes from
 Hyperliquid's public API through CCXT.
 
-**Get an API key with full history, 1 month free (then USD 19/month, card required, cancel anytime):
+**Get an API key with full history, 14 days free (then USD 19/month, card required, cancel anytime):
 [tiktape.xyz/start](https://tiktape.xyz/start?plan=monthly&utm_source=pypi&utm_medium=readme&utm_campaign=ccxt-tiktape).**
 For a single backfill, one-time [Candle Packs](https://tiktape.xyz/pricing?utm_source=pypi&utm_medium=readme&utm_campaign=ccxt-tiktape#candlePackCard)
 are USD 7, 12 or 17 (500k, 2M or 10M candles, valid 12 months, OHLCV only).
@@ -46,7 +46,7 @@ ascending, floats.
 
 ### Runnable examples
 
-Each script runs as is with `TIKTAPE_API_KEY` set ([get a key](https://tiktape.xyz/start?plan=monthly&utm_source=github&utm_medium=readme&utm_campaign=ccxt-tiktape-examples), 1 month free):
+Each script runs as is with `TIKTAPE_API_KEY` set ([get a key](https://tiktape.xyz/start?plan=monthly&utm_source=github&utm_medium=readme&utm_campaign=ccxt-tiktape-examples), 14 days free):
 
 | Script | What it shows |
 |---|---|
