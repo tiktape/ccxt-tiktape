@@ -15,7 +15,7 @@ Hyperliquid's public API through CCXT.
 [tiktape.xyz/start](https://tiktape.xyz/start?plan=monthly&utm_source=pypi&utm_medium=readme&utm_campaign=ccxt-tiktape).**
 For a single backfill, one-time [Candle Packs](https://tiktape.xyz/pricing?utm_source=pypi&utm_medium=readme&utm_campaign=ccxt-tiktape#candlePackCard)
 are USD 7, 12 or 17 (500k, 2M or 10M candles, valid 12 months, OHLCV only).
-To look at the data first, see the [free sample dataset](#free-sample-dataset).
+To look at the data first, see the [free sample dataset](#free-sample-dataset) or try **Keyless Preview Mode** (no API key needed): `GET https://tiktape.xyz/api/v1/coverage`, `GET https://tiktape.xyz/api/v1/metadata`, or any dataset (`ohlcv`, `funding`, `oi`, `liquidations`, `wallets`) & `/mcp` for the frozen 72h window (`2025-12-29..2025-12-31`, `BTC/ETH/SOL/HYPE/ARB/DOGE` + top-20 wallets).
 
 ## Install
 
