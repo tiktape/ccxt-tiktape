@@ -135,6 +135,15 @@ this package and write them in Freqtrade's data format (for example
 `user_data/data/hyperliquid/BTC_USDC_USDC-1m-futures.feather`), then backtest
 from files.
 
+## Guides & provider comparisons
+
+- [TikTape Hyperliquid Historical Data API](https://tiktape.xyz/) & [API / MCP Docs](https://tiktape.xyz/docs) — $19/mo (14-day free trial) or one-time Candle Packs from $7
+- [Hyperliquid 5,000-candle limit explained](https://tiktape.xyz/learn/hyperliquid-5000-candle-limit)
+- [Hyperliquid S3 data traps (asset_ctxs, funding, Parquet)](https://tiktape.xyz/learn/hyperliquid-s3-traps)
+- [Hyperliquid wallet history & past leaderboards API](https://tiktape.xyz/learn/hyperliquid-wallet-history)
+- [Hyperliquid remote MCP server for AI agents (Claude Code)](https://tiktape.xyz/learn/historical-perp-data-api-ai-agents-mcp)
+- [Hyperliquid historical data APIs compared (2027)](https://tiktape.xyz/compare/hyperliquid-ohlcv): [TikTape vs 0xArchive](https://tiktape.xyz/compare/0xarchive-alternative) · [TikTape vs Hyperdash](https://tiktape.xyz/compare/hyperdash-alternative) · [TikTape vs Tardis.dev](https://tiktape.xyz/compare/tardis-hyperliquid)
+
 ## Free sample dataset
 
 BTC and ETH 1h/1d candles plus hourly funding (Aug-Oct 2026), CC-BY-4.0:
