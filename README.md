@@ -98,7 +98,7 @@ To go faster, lower it with
 | 429 rate limit or monthly quota | `RateLimitExceeded` |
 | 400 unsupported market or parameter | `BadSymbol` / `BadRequest` |
 
-## Funding, open interest and MCP
+## Funding, open interest, liquidations and MCP
 
 This package serves only OHLCV from TikTape. The TikTape API covers 970+
 Hyperliquid markets (perps including delisted ones, spot and HIP-3) and has more
@@ -108,15 +108,20 @@ datasets, which you call directly with the same Pro or free trial key:
 |---|---|---|
 | Hourly perp funding rates | `GET https://tiktape.xyz/api/v1/funding` | from 2023-05-12 |
 | Perp open interest, 1m to 1d | `GET https://tiktape.xyz/api/v1/oi` | from 2023-05-20 (HIP-3 from 2026-12-11) |
-| OHLCV, funding and open interest for AI agents | Remote MCP server `https://tiktape.xyz/mcp` | same as above |
+| Liquidation fills, updated hourly | `GET https://tiktape.xyz/api/v1/liquidations` | from 2025-07-28 |
+| OHLCV, funding, open interest and liquidations for AI agents | Remote MCP server `https://tiktape.xyz/mcp` | same as above |
 
 ```bash
 curl -H "X-API-Key: $TIKTAPE_API_KEY" \
   "https://tiktape.xyz/api/v1/oi?coin=BTC&interval=1h&startTime=1767139200000&limit=24"
+
+curl -H "X-API-Key: $TIKTAPE_API_KEY" \
+  "https://tiktape.xyz/api/v1/liquidations?coin=BTC&startTime=1760130900000&limit=24"
 ```
 
 Parameters and coverage: [API docs](https://tiktape.xyz/docs?utm_source=pypi&utm_medium=readme&utm_campaign=ccxt-tiktape). Candle Packs do
-not include funding or open interest.
+not include funding, open interest or liquidations. Liquidations up to 2026-12-20:
+[Data: Hydromancer Reservoir (reservoir.hydromancer.xyz)](https://reservoir.hydromancer.xyz), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), re-partitioned and re-sorted by TikTape.
 
 ## Freqtrade
 
