@@ -115,7 +115,7 @@ class tiktape(ccxt.hyperliquid):  # noqa: N801 - CCXT exchange classes are lower
         """
         if not self.apiKey:
             raise AuthenticationError(
-                self.id + " fetch_ohlcv() requires an apiKey. Get one at " + GET_KEY_URL + " (1 month free, then USD 19/month)"
+                self.id + " fetch_ohlcv() requires an apiKey. Get one at " + GET_KEY_URL + " (14 days free, then USD 19/month)"
             )
         if timeframe not in TIMEFRAMES:
             raise BadRequest(self.id + " fetch_ohlcv() does not support timeframe " + str(timeframe))
@@ -233,7 +233,7 @@ class tiktape(ccxt.hyperliquid):  # noqa: N801 - CCXT exchange classes are lower
                 message = body.strip()
         detail = self.id + " " + str(message or reason)
         if code == 401:
-            raise AuthenticationError(detail + ". Get a key at " + GET_KEY_URL + " (1 month free, then USD 19/month)")
+            raise AuthenticationError(detail + ". Get a key at " + GET_KEY_URL + " (14 days free, then USD 19/month)")
         if code == 403:
             raise PermissionDenied(detail)
         if code == 429:

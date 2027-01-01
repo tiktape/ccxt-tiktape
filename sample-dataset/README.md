@@ -42,7 +42,7 @@ Hyperliquid's public API serves only the most recent 5000 candles per interval
 every Hyperliquid perp, spot and HIP-3 market.
 
 **Need more pairs, 1m bars or a longer range? Get an API key with full history,
-1 month free (then USD 19/month, cancel anytime), at
+14 days free (then USD 19/month, cancel anytime), at
 [tiktape.xyz/start](https://tiktape.xyz/start?plan=monthly&utm_source=github&utm_medium=repo&utm_campaign=btc-eth-sample-2026-11).**
 
 ## Files

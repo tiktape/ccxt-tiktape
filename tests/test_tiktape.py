@@ -146,7 +146,7 @@ def test_paginate_requires_since():
 
 def test_missing_api_key_points_to_trial():
     ex = FakeTikTape(apiKey="")
-    with pytest.raises(AuthenticationError, match="start\\?plan=monthly.*1 month free"):
+    with pytest.raises(AuthenticationError, match="start\\?plan=monthly.*14 days free"):
         ex.fetch_ohlcv("BTC/USDC:USDC", "1h")
 
 
